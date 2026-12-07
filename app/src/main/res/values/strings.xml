@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ISP Billing</string>
+    <string name="tagline_default">Unlimited Fiber Internet, Fast Support, Unified Billing</string>
+    <string name="login_title">Sign In</string>
+    <string name="login_subtitle">Unified Portal for Customers, Agents, Collectors, Technicians &amp; Admin</string>
+    <string name="quick_check_bill">Quick Bill Check &amp; Instant Pay (QRIS)</string>
+    <string name="server_settings">Server &amp; Printer Settings</string>
+    <string name="logout_confirm_title">Sign Out</string>
+    <string name="logout_confirm_msg">Are you sure you want to sign out of your current session?</string>
+</resources>

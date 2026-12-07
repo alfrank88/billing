@@ -1,0 +1,25 @@
+package com.alijaya.billing.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+val BgDark = Color(0xFF0B132B)
+val SurfaceDark = Color(0xFF0F172A)
+val CardDark = Color(0xFF1C2541)
+val CardDarkAlt = Color(0xFF1E293B)
+val CardDarker = Color(0xFF111C38)
+val PrimaryBlue = Color(0xFF2563EB)
+val PrimaryDark = Color(0xFF1D4ED8)
+val AccentCyan = Color(0xFF38BDF8)
+val TealNetwork = Color(0xFF0D9488)
+val SuccessGreen = Color(0xFF10B981)
+val SuccessLight = Color(0xFF4ADE80)
+val WarningAmber = Color(0xFFFBBF24)
+val WarningOrange = Color(0xFFD97706)
+val DangerRed = Color(0xFFEF4444)
+val DangerSoft = Color(0xFFF87171)
+val DangerBannerBg = Color(0xFF7F1D1D)
+val PurpleTeam = Color(0xFF7C3AED)
+val TextWhite = Color(0xFFFFFFFF)
+val TextMuted = Color(0xFFCBD5E1)
+val TextHint = Color(0xFF94A3B8)
+val BorderSlate = Color(0xFF334155)
